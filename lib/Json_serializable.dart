@@ -1,0 +1,4 @@
+abstract interface class JsonSerializable {
+  Map<String, dynamic> toJson();
+  void fromJson(Map<String, dynamic> jsonData);
+}
